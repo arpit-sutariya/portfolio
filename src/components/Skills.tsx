@@ -7,7 +7,7 @@ export default function Skills() {
     <section id="skills" className="py-20 md:py-28">
       <div className="mx-auto max-w-page px-5 md:px-10">
         <SectionHeader
-          index="03"
+          index="04"
           label="Toolkit"
           aside="What I reach for"
           title={
