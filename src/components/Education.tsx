@@ -7,7 +7,7 @@ export default function Education() {
     <section id="education" className="py-20 md:py-28">
       <div className="mx-auto max-w-page px-5 md:px-10">
         <SectionHeader
-          index="04"
+          index="05"
           label="Education"
           title={
             <>

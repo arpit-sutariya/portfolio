@@ -14,7 +14,7 @@ export default function Contact() {
       <div className="mx-auto max-w-page px-5 md:px-10">
         <Reveal>
           <div className="rule flex items-center justify-between border-t pt-4">
-            <p className="label">(05) &nbsp;Contact</p>
+            <p className="label">(06) &nbsp;Contact</p>
             <p className="label hidden sm:block">Say hello</p>
           </div>
 

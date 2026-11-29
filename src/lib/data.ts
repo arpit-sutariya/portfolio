@@ -281,6 +281,56 @@ export const MORE_PROJECTS = [
   },
 ];
 
+export type Research = {
+  title: string;
+  venue: string;
+  year: string;
+  kind: string;
+  summary: string;
+  bullets: string[];
+  tech: string[];
+  metrics: { value: string; label: string }[];
+};
+
+export const RESEARCH: Research[] = [
+  {
+    title: "Handwritten Text Recognition and Grammar Correction",
+    venue: "IC-CCDS",
+    year: "2025",
+    kind: "Conference paper",
+    summary:
+      "An end-to-end pipeline that reads a photo of handwriting and returns clean, grammatically corrected text in a single request.",
+    bullets: [
+      "Reached 91% recognition accuracy on 23,600 handwritten samples with a TensorFlow sequence model trained with CTC loss, after OpenCV preprocessing and Tesseract and EasyOCR extraction to cope with inconsistent handwriting styles.",
+      "Chained Gramformer onto the recognized text, improving grammar-correction consistency by 18% and turning recognition and correction into one pipeline from image upload to corrected output.",
+    ],
+    tech: ["TensorFlow", "CTC loss", "OpenCV", "Tesseract", "EasyOCR", "Gramformer"],
+    metrics: [
+      { value: "91%", label: "Recognition accuracy" },
+      { value: "23.6K", label: "Handwritten samples" },
+      { value: "+18%", label: "Grammar consistency" },
+    ],
+  },
+  {
+    title: "Multimodal Early Detection of Brain Diseases",
+    venue: "ICICBDA",
+    year: "2024",
+    kind: "Conference paper",
+    summary:
+      "A diagnostic tool that combines MRI scans with what a patient's voice reveals, served as a deployed web app rather than a notebook.",
+    bullets: [
+      "Reached a 0.84 F1-score for early brain-disease detection by fusing DenseNet MRI classification with acoustic and linguistic speech features extracted from voice recordings using Parselmouth (Praat) and NLP.",
+      "Took the models from offline experiments to a working service: a Flask backend on AWS that accepts MRI and audio uploads and returns real-time predictions with confidence scores.",
+    ],
+    tech: ["DenseNet", "Parselmouth", "NLP", "Flask", "AWS"],
+    metrics: [
+      { value: "0.84", label: "F1-score" },
+      { value: "2", label: "Modalities, MRI + speech" },
+      { value: "Live", label: "Deployed on AWS" },
+    ],
+  },
+];
+
 export const EDUCATION = [
   {
     school: "University of Southern California",
@@ -312,6 +362,7 @@ export const EDUCATION = [
 export const NAV_LINKS = [
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
+  { label: "Research", href: "#research" },
   { label: "Skills", href: "#skills" },
   { label: "Education", href: "#education" },
   { label: "Contact", href: "#contact" },

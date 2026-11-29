@@ -79,7 +79,7 @@ export default function Navbar() {
         </ul>
 
         <div className="flex items-center justify-end gap-4">
-          <span className="label hidden tabular-nums sm:inline" suppressHydrationWarning>
+          <span className="label hidden whitespace-nowrap tabular-nums lg:inline" suppressHydrationWarning>
             LA {time}
           </span>
           <ThemeToggle />
