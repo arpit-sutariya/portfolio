@@ -1,7 +1,7 @@
 import { HIGHLIGHTS, PERSONAL } from "@/lib/data";
 
 const facts = [
-  { k: "Currently", v: "Software Engineering Intern, Amazon Music", s: "Summer 2026" },
+  { k: "Most recently", v: "Software Engineering Intern, Amazon Music", s: "May – Aug 2026" },
   { k: "Previously", v: "Graduate Research Assistant, USC Viterbi", s: "2025 – 2026" },
   { k: "Studying", v: "M.S. Applied Data Science, USC", s: "Graduating Dec 2026" },
   { k: "Based in", v: "Los Angeles, California", s: "Pacific Time" },
