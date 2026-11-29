@@ -16,7 +16,7 @@ export const PERSONAL = {
 export const HIGHLIGHTS = [
   { value: "416K", label: "LLM-generated training pairs shipped at Amazon" },
   { value: "3×", label: "Faster BigQuery workloads (2.5s → 0.8s)" },
-  { value: "95%", label: "Data issues caught before production" },
+  { value: "<1s", label: "Multilingual semantic search over 50K legal text chunks" },
   { value: "102/102", label: "Data-access attacks refused by my SQL agent" },
 ];
 
@@ -92,11 +92,11 @@ export const EXPERIENCE: Experience[] = [
     location: "Mumbai, India",
     period: "May 2024 — Aug 2024",
     bullets: [
-      "Worked with 2M daily records to surface business insights, writing SQL and Python for feature engineering, EDA, and statistical hypothesis testing, and building scikit-learn models to back the findings.",
-      "Caught 95% of data issues before production by putting together an automated data quality framework with Great Expectations, layered with anomaly detection and schema-drift monitoring.",
-      "Cut data-prep time by 40% by tuning SQL queries and ETL pipelines and shipping Tableau and Power BI dashboards on top of a star-schema data model the business team could actually navigate.",
+      "Built a legal RAG platform over 500 mining laws and compliance documents (about 20,000 structured sections), embedding them with Sentence-BERT and LegalBERT into FAISS and Pinecone indexes for sub-second multilingual semantic search across 50K chunks, with every answer citing its source section.",
+      "Turned multi-hour analysis workflows into under a minute for 90 to 100 users by shipping React and Flask dashboards over REST APIs with async workflows and session management, serving LLaMA-based models and OpenAI embeddings as Docker microservices.",
+      "Cut the business team's data prep time by 40% with Tableau and Power BI dashboards on a star-schema model and tuned critical-path SQL, after defining each KPI with stakeholders and walking them through the findings.",
     ],
-    tags: ["SQL", "Python", "scikit-learn", "Great Expectations", "Tableau", "Power BI"],
+    tags: ["RAG", "Sentence-BERT", "LegalBERT", "FAISS", "Pinecone", "React", "Flask", "Docker", "Tableau", "Power BI"],
   },
   {
     role: "Web Developer Intern",
